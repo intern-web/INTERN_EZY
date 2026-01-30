@@ -1,0 +1,27 @@
+.postUploader {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 7px -7px rgba(0,0,0,0.75);
+  margin-bottom: 20px;
+}
+
+.postUploader__top {
+  display: flex;
+  align-items: center;
+}
+
+.postUploader__top form {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+}
+
+.postUploader__top input {
+  padding: 10px;
+  border-radius: 999px;
+  border: none;
+  background: #f0f2f5;
+  margin-bottom: 10px;
+}

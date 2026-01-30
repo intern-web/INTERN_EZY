@@ -1,0 +1,132 @@
+/* . {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+body{
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: -webkit-image-set("BG.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    transition: background-image 0.5s ease-in-out;
+}
+
+.weather-info{
+    font-size: 20px;
+}
+
+.Container{
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 50px;
+    width: 700px;
+    max-width: 90%;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.app-title{
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.search-box{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.search-box input{
+    width: 70%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+}
+
+.search-box button{
+    margin-left: 10px;
+    padding: 12px 8px;
+    border-radius: 10px;
+    border: none;
+    background-color: #00d2ff;
+    color: white;
+    cursor: pointer;
+}
+
+.temp-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.temp-container p{
+    font-size: 55px;
+    margin-right: 15px;
+}
+
+.temp-container span{
+    font-size: 55px;
+}
+
+.weather-description{
+    font-style: italic;
+}
+
+.advice-box{
+    margin-top: 30px;
+}
+
+.advice-text{
+    margin: 15px 0;
+    font-style: italic;
+}
+
+.advice-box button{
+    padding:10px 20px;
+    border-radius: 10px;
+    border: none;
+    background: orange;
+    color: white;
+    cursor: pointer;
+}
+
+.error-text{
+    color: red;
+    margin-top: 10px;
+}
+
+.sunny-bg {
+    background: url('SUNNY.jpg') center/cover ;
+}
+.rainy-bg {
+    background: url('RAINY.jpg') center/cover ;
+}
+.cloudy-bg {
+    background: url('CLOUDY.jpg') center/cover;
+}
+.snowy-bg {
+    background: url('SNOW.jpg') center/cover;
+}
+.thunderstorm-bg {
+    background: url('THUNDER.jpg') center/cover;
+}
+
+@media (max-width: 480px){
+    .Container{
+        padding: 20px;
+    }
+
+    .app-title{
+        font-size: 28px;}
+    
+    .temp-container p, .temp-container span{
+        font-size: 40px;
+    }
+}

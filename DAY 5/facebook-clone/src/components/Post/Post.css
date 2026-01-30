@@ -1,0 +1,27 @@
+.post {
+  background: white;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 7px -7px rgba(0,0,0,0.75);
+}
+
+.post__top {
+  display: flex;
+  align-items: center;
+}
+
+.post__top div {
+  margin-left: 10px;
+}
+
+.post__top p {
+  font-size: 12px;
+  color: gray;
+}
+
+.post__image img {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 10px;
+}

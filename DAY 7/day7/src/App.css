@@ -1,0 +1,92 @@
+/* -----------------------------
+   Body styles
+----------------------------- */
+body {
+  font-family: Arial;
+  background: #f4f4f4; /* light gray background */
+  background: -webkit-image-set('4.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1{
+  text-align: center;
+}
+/* -----------------------------
+   Container for todo app
+----------------------------- */
+.container {
+  width: 400px;
+  margin: 40px auto;  /* center the box */
+  background: white;
+  padding: 20px;
+  border-radius: 10px; /* rounded corners */
+}
+
+/* -----------------------------
+   Input fields
+----------------------------- */
+input {
+  width: 100%;      /* full width */
+  padding: 10px;
+  margin-top: 10px;
+  box-sizing: border-box;
+}
+
+/* -----------------------------
+   Buttons
+----------------------------- */
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: #4caf50; /* green */
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #45a049; /* darker green on hover */
+}
+
+/* -----------------------------
+   Task list
+----------------------------- */
+ul {
+  list-style: none; /* remove bullets */
+  padding: 0;
+}
+
+li {
+  background: #eee; /* light gray task box */
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+/* Buttons inside each task */
+li .buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* -----------------------------
+   Expired task styles
+----------------------------- */
+.expired {
+  color: red;
+  text-decoration: line-through; /* strike through text */
+  background: #ffe5e5; /* light red background */
+}
+
+/* -----------------------------
+   Completed task styles
+----------------------------- */
+.completed {
+  color: green;
+  text-decoration: line-through; /* strike through text */
+  background: #e0ffe0; /* light green background */
+}

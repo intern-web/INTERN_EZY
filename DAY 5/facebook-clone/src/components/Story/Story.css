@@ -1,0 +1,28 @@
+.story {
+  width: 120px;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 10px;
+  position: relative;
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 5px 8px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+
+.story:hover {
+  transform: scale(1.03);
+}
+
+.story__avatar {
+  margin: 10px;
+  border: 3px solid #1877f2;
+}
+
+.story h4 {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 14px;
+}

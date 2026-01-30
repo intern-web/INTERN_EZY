@@ -1,0 +1,16 @@
+.sidebarRow {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.sidebarRow:hover {
+  background: #e4e6eb;
+  border-radius: 8px;
+}
+
+.sidebarRow h4 {
+  margin-left: 15px;
+  font-weight: 500;
+}

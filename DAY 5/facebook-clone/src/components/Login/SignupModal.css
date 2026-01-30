@@ -1,0 +1,46 @@
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal__card {
+  background: white;
+  padding: 25px;
+  width: 350px;
+  border-radius: 10px;
+}
+
+.modal__card h2 {
+  margin-bottom: 15px;
+}
+
+.modal__card input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.modal__card button {
+  width: 100%;
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.modal__card span {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  cursor: pointer;
+  color: gray;
+}

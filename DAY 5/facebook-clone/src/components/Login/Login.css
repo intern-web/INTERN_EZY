@@ -1,0 +1,105 @@
+/* Full screen background */
+.login {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f2f5;
+}
+
+
+/* Login card */
+.login__card {
+  background-color: white;
+  width: 380px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+/* Brand (logo + text) */
+.login__brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.login__logoImg {
+  width: 48px;
+  height: auto;
+  margin-right: 12px;
+}
+
+.login__logoText {
+  color: #1877f2;
+  font-size: 48px;
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* Input fields */
+.login__input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  background-color: #fff;
+}
+
+.login__input:focus {
+  outline: none;
+  border-color: #1877f2;
+}
+
+/* Divider text */
+.login__divider {
+  margin: 15px 0;
+  color: gray;
+  font-size: 14px;
+}
+
+/* Buttons */
+.login__btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+/* Primary blue button */
+.login__btn.primary,
+.login__btn.outline {
+  background-color: #1877f2;
+  color: white;
+  margin-top: 10px;
+}
+
+.login__btn.primary:hover,
+.login__btn.outline:hover {
+  background-color: #166fe5;
+}
+
+/* Small screen support */
+@media (max-width: 450px) {
+  .login__card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .login__logoText {
+    font-size: 40px;
+  }
+  .login__logoImg {
+    width: 40px;
+    margin-right: 8px;
+  }
+}

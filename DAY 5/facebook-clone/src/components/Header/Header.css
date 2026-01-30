@@ -1,0 +1,29 @@
+.header {
+  position: sticky;
+  top: 0;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  box-shadow: 0 5px 8px -5px rgba(0,0,0,0.3);
+  z-index: 100;
+}
+
+.header img {
+  height: 40px;
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header__right h4 {
+  margin-right: 10px;
+}
+
+h1{
+  color:blue;
+}
